@@ -8,8 +8,9 @@ Engineering Tech Lead and backend developer focused on production systems, incid
 
 I lead engineering teams, refine work into clear and actionable tasks, and write practical development guides that promote sound engineering practices. I also work with AI-assisted development, including building MCP servers and improving developer workflows.
 
-## What I’m Building
+## Crafted
 
+- [Canvas Workflow](https://github.com/tharlysonribeiro/canvas-workflow) — a lightweight workflow for building software with coding agents.
 - [Agent Toolkit](https://github.com/tharlysonribeiro/agent-toolkit) — reusable plugins, skills, hooks, and MCP setup for Codex and Claude Code.
 
 ## Connect
