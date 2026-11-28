@@ -11,7 +11,7 @@ I lead engineering teams, refine work into clear and actionable tasks, and write
 ## Crafted
 
 - [Canvas Workflow](https://github.com/tharlysonribeiro/canvas-workflow) — a lightweight workflow for building software with coding agents.
-- [Agent Toolkit](https://github.com/tharlysonribeiro/agent-toolkit) — reusable plugins, skills, hooks, and MCP setup for Codex and Claude Code.
+- [Agent Stack](https://github.com/tharlysonribeiro/agent-stack) — reusable plugins, skills, hooks, and MCP setup for Codex and Claude Code.
 
 ## Connect
 
